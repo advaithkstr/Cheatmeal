@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@350;400;600;800;900&family=JetBrains+Mono:wght@400;750&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Outfit', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  --color-vibrant-orange: #FF6B35;
+  --color-vibrant-blue: #004E89;
+  --color-vibrant-yellow: #EFEFD0;
+  --color-vibrant-dark: #1A1A1A;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FF6B35;
+  color: #1A1A1A;
+  margin: 0;
+}
+
+/* Custom raw markdown tables styled with vibrant blue borders and bold text */
+.recipe-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.recipe-markdown th {
+  background-color: #004E89;
+  color: #ffffff;
+  font-weight: 800;
+  text-transform: uppercase;
+  text-align: left;
+  padding: 0.75rem;
+  border: 2px solid #004E89;
+}
+
+.recipe-markdown td {
+  padding: 0.75rem;
+  border-bottom: 2px solid #004E89;
+  font-weight: 700;
+  color: #1A1A1A;
+}
+
+.recipe-markdown tr:nth-child(even) td {
+  background-color: rgba(0, 78, 137, 0.05);
+}
+

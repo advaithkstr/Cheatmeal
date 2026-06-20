@@ -1,0 +1,8 @@
+{
+  "name": "CheatMeal",
+  "description": "Zero-nonsense, hyper-practical cooking engine that instantly generates quick, action-focused street-style snack recipes from available ingredients or specific dishes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
